@@ -1,5 +1,22 @@
 # FileLoader
+## Usage
+This class is automatically called by `Display`. Below is an example program that demonstrates how to load data.
 
+	#include <iostream>
+	#include "file_loader.h"
+	
+	int main( void )
+	{
+		FileLoader file("test.txt");
+		if(file.Load() == 0)
+			std::cout << file << std::endl;		//shows loaded content
+		std::cout << file.data[0].x << std::endl;	// access to X variable of the object 0
+		return 0;
+	
+	}
+
+
+***
 ## Class data members
 
 * private:
