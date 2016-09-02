@@ -4,5 +4,5 @@ Choose topic:
 
 * Interior_Decorator
 * [RawObjectData](https://github.com/huntekah/Interior_decorator-OpenGL_Project/wiki/RawObjectData) 
-* FileLoader
+* [FileLoader](https://github.com/huntekah/Interior_decorator-OpenGL_Project/wiki/FileLoader)
 * Display
