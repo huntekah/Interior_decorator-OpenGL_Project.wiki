@@ -17,3 +17,5 @@
 	+ Saves the Data about objects to file.
 * void SetPath(const std::string path)
 	+ Changes DefaultPath
+* RawObjData& get(unsigned id);
+	+ Returns reference to Data[id] Object
