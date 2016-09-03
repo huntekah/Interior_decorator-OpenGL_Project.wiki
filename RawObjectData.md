@@ -5,7 +5,7 @@ This class provides a structure for a raw data of an object.
 * position
 	+ _double_ x, y, z
 * Rotation
-	+ _double_ RotationX, RotationY, RotationZ
+	+ _glm::quat_ rotation
 * Scale
 	+ _double_ ScaleX, ScaleY, ScaleZ
 * File Paths:
