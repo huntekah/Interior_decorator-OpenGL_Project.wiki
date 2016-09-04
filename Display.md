@@ -3,7 +3,8 @@
 ## About
 This class is the main class of the project. It allows to draw objects and move them on the screen. 
 ***
-## private:
+## Class members
+### private:
 	
 * double lastTime;
 	+ This variable is used to measure time between calls of SetDeltaTime();
@@ -36,7 +37,7 @@ This class is the main class of the project. It allows to draw objects and move 
 *	double deltaTime;
 	+ variable that hold's time between two calls of SetDeltaTime().
 	
-## public:
+### public:
 *	Display(std::string, GLFWwindow*const&);
 	+ Constructor That Initializes the relevant stuff.
 	+ First parameter is the path to the file with object data. Second is just a window.
