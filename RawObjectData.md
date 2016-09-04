@@ -2,12 +2,7 @@
 This class provides a structure for a raw data of an object.
 ## class data members:
 * _int_ id
-* position
-	+ _double_ x, y, z
-* Rotation
-	+ _glm::quat_ rotation
-* Scale
-	+ _double_ ScaleX, ScaleY, ScaleZ
+* _glm::mat4_ modelMatrix
 * File Paths:
 	+ _const std::string_ ObjFilePath;
 	+ _const std::string_ ObjUVMapPath;
