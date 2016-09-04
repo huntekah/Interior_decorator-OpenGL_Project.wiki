@@ -10,7 +10,7 @@ This class is automatically called by `Display`. Below is an example program tha
 		FileLoader file("test.txt");
 		if(file.Load() == 0)
 			std::cout << file << std::endl;		//shows loaded content
-		std::cout << file.data[0].x << std::endl;	// access to X variable of the object 0
+		std::cout << file.data[0].objFilePath << std::endl;	// access to objFilePath variable of the object 0
 		return 0;
 	
 	}
