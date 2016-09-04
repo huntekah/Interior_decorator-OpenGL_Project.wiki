@@ -3,7 +3,7 @@ This class provides a structure for a raw data of an object.
 ## class data members:
 * _int_ id
 * _glm::mat4_ modelMatrix
-        + keeps the info about the model location, rotation and scale.
+	+ keeps the info about the model location, rotation and scale.
 * File Paths:
 	+ _const std::string_ ObjFilePath;
 	+ _const std::string_ ObjUVMapPath;
